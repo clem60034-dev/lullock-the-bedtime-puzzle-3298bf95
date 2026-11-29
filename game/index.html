@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — the bedtime puzzle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="scene" width="1280" height="720" aria-label="Lullock bedtime puzzle: a slow wooden wheel to turn"></canvas>
+  <header class="hud">
+    <h1>Lullock</h1>
+    <p id="hint">Drag the wheel slowly, or use ← → keys, to bring the lit petal to the moon.</p>
+  </header>
+  <div class="moons" id="moons" aria-label="Petals settled">
+    <span class="moon" data-i="0">☾</span><span class="moon" data-i="1">☾</span><span class="moon" data-i="2">☾</span>
+  </div>
+  <div class="controls">
+    <button id="soundBtn" type="button">Sound: on</button>
+    <button id="againBtn" type="button" hidden>Begin again</button>
+  </div>
+  <div id="begin" class="begin">
+    <div class="card">
+      <h2>Lullock</h2>
+      <p>A slow bedtime puzzle. One wheel, three quiet turns, then a breath.<br>
+      No score. No timer. Nothing to fail. Just wind down.</p>
+      <p class="small">Drag the wheel, or use the arrow keys. Headphones help, sound is gentle.</p>
+      <button id="startBtn" type="button">Begin winding down</button>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
